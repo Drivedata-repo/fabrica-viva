@@ -1,0 +1,5 @@
+Texturas e HDRI da Poly Haven (polyhaven.com), licença CC0:
+- asphalt_02 (cor e normal)
+- hangar_concrete_floor (cor)
+- box_profile_metal_sheet (normal)
+- kloofendal_48d_partly_cloudy_puresky (HDRI)
